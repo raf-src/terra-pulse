@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TERRA PULSE — An interactive earth-tone break canvas with tactile color motion, ambient Web Audio soundscapes, and calm prompts."
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>TERRA // PULSE</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div>
+        <button type="button">TERRA // PULSE</button>
+        </div>
+
+        <!-- zen mode button for the user to toggle on and off -->
+        <button type="button" aria-pressed="false">
+            ZEN MODE
+        </button>
+   
+        <!-- snapshot button for the user to take a snapshot of the canvas and download -->
+        <button type="button">
+            SNAPSHOT
+        </button>
+      </nav>
+
+    </header>
+
+    <!-- Main surface for the interactive color scene. -->
+    <canvas></canvas>
+
+    <!-- The prompt toggle controls whether a message appears here. -->
+    <p></p>
+
+    <main>
+
+    <div>
+        <!-- this is where the positive prompts will be displayed for the user -->
+        <p></p>
+    </div>
+
+    <div>
+        <div> 
+
+        </div>
+        <button type="button">Add Color</button>
+        <button type="button">Remove Color</button>
+        <button type="button">Randomize</button>
+      </div>
+
+      <div>
+        <button type="button" aria-pressed="false">Prompts ON/OFF</button>
+        <button type="button" aria-pressed="false">Sound ON/OFF</button>
+      </div>
+    </main>
+
+    <footer>
+        <div>
+            
+            <nav>
+                <a href="#contact">Contact</a>
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Use</a>
+            </nav>
+
+            <p>
+               © 2027 TERRA PULSE. ALL RIGHTS RESERVED.  
+            </p>
+        </div>
+
+        <nav class="site-footer__social" aria-label="Social media links">
+          <a
+            href="https://www.spotify.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Spotify"
+          >
+            <i class="fa-brands fa-spotify"></i>
+          </a>
+
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a
+            href="https://x.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X"
+          >
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+
+          <a
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+          >
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+
+          <a
+            href="https://www.tiktok.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+          >
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </nav>
+          
+       
+    </footer>
+    <script src="assets/js/script.js"> </script>
+  </body>
+</html>
